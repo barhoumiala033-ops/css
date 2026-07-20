@@ -1,0 +1,44 @@
+*{
+    background-color: brown;
+}
+#blue-bordered {
+    border : 5px bleu en pointillés ;
+}
+.box p {
+				color : rgb(0, 255, 26) ;
+		}  
+ 
+article > ; p {
+    font-weight : bold ;
+    background-color : #333 ;
+    color : #fff ;
+    padding : .5em ;
+}
+h1 + p {
+    font-weight : bold ;
+    background-color : #333 ;
+    color : #fff ;
+    padding : .5em ;
+}   
+h1 ~ p {
+    font-weight : bold ;
+    background-color:red ;
+    color : #fff ;
+    padding : .5em ;
+}
+div{
+    hauteur : 150px ;
+    width : 90% ;
+}
+ p {
+        border : 10px solid black ;
+        margin : 20px ;
+      }
+
+      .rounded {
+        border-radius : 15px ;
+      }
+
+      .elliptical {
+        border-radius : 50px / 25px ;
+      }
